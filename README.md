@@ -1,5 +1,7 @@
 # The normalized number of zero signed sums ±1±2±…±n increases from n=16
 
+Zenodo: [doi:10.5281/zenodo.24708264](https://doi.org/10.5281/zenodo.24708264) (all versions).
+
 Let S_n = ε_1 + 2ε_2 + … + nε_n with independent fair signs, and Q_n = 1² + … + n². Along n ≡ 0, 3 (mod 4) the
 sequence √Q_n P(S_n = 0) tends to √(2/π) (Sullivan, 2013). The paper proves that it increases strictly from n = 16,
 with decreases only at 3→4, 8→11 and 15→16, and gives the same classification when each summand is repeated m times
