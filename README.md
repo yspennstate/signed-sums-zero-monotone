@@ -9,7 +9,7 @@ with decreases only at 3→4, 8→11 and 15→16, and gives the same classificat
 
 Files:
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `check_polynomial.py`: decides the 1268 comparisons with mn < 320 by multiplying out the generating polynomial,
   checks the rational identities and the numerical inequality used in the proof, and prints the values in the
   closing remark. Output in `check_polynomial.out`.
